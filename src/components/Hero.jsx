@@ -42,7 +42,7 @@ export default function Hero() {
         </h1>
         <p style={{ ...S.sub, opacity: fade ? 0 : 1, transition:"opacity 0.35s ease 0.05s" }}>{s.sub}</p>
         <div style={S.btnRow}>
-          <button onClick={scrollToContact} style={S.btnPrimary}>Nous Rejoindre</button>
+           <button onClick={scrollToContact} style={S.btnPrimary}>Nous Rejoindre</button> 
           <button onClick={() => { const el=document.getElementById("spentana"); if(el) window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-68,behavior:"smooth"}) }} style={S.btnSecondary}>Découvrir →</button>
         </div>
       </div>

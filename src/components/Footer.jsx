@@ -5,7 +5,7 @@ export default function Footer() {
   }
 
   return (
-    <footer style={S.footer}>
+    <footer id="contact" style={S.footer}>
       <div style={S.topBar}>
         <div style={S.inner}>
           <div style={S.topGrid}>
@@ -35,7 +35,7 @@ export default function Footer() {
               <div style={S.footText}>📧 spentanaofficiel@gmail.com</div>
               <div style={S.footText}>📍 By-Pass Alasora</div>
               <div style={S.footText}>🕐 Lun – Sam · 08h – 18h</div>
-              <button onClick={() => scrollTo("contact")} style={S.ctaBtn}>Nous rejoindre →</button>
+           {/* <button onClick={() => scrollTo("contact")} style={S.ctaBtn}>Nous rejoindre →</button> */}
             </div>
           </div>
         </div>
